@@ -9,3 +9,9 @@ La [simulación en Proteus](prueba-uart.md) y la conexión física siguen pendie
 Compilamos desde una carpeta donde CCS no encontraba `18F4550.h`. El compilador mostró `Error 18` y `File can not be opened`. No se generó el archivo `.hex`.
 
 Hicimos accesible la cabecera desde la carpeta `Devices` de CCS. Con la cabecera disponible, la misma fuente compiló con **0 errores y 0 advertencias** y generó el `.hex`.
+
+## 2. El PIC no tiene UART2
+
+Elegimos `UART2` por equivocación en `#use rs232`. CCS mostró `Error 100` con el mensaje `No Second UART`. Los demás errores venían de que el puerto `TERMINAL` no pudo declararse.
+
+Volvimos a `UART1`, que usa `RC6/TX` y `RC7/RX`. La compilación generó el `.hex` con **0 errores y 0 advertencias**.
