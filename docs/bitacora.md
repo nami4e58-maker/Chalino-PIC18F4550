@@ -45,3 +45,9 @@ Usamos `output_high` para `1`. En el listado corregido, esa rama sube `RD1` y lu
 Escribimos la letra `O` como comando de apagado. La comparación que generó CCS aceptaba `0x4F`, el código de esa letra. La guía pide enviar el número `0`.
 
 Volvimos a `case '0'`. En la nueva compilación verificamos que la comparación acepta `0x30`, el código del número `0`.
+
+## 8. Enter se interpretaba como un comando
+
+Quitamos los casos de `CR` y `LF` en una copia. El listado confirmó que esos caracteres ya no tenían un caso propio. Si la terminal los agrega al presionar Enter, el programa los mandaría al caso `COMANDO INVALIDO`.
+
+Recuperamos ambos casos con un `break` sin respuesta. Verificamos que aparecen las comparaciones de `0x0D` y `0x0A` en el listado corregido.
