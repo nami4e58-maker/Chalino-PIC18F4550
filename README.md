@@ -2,7 +2,7 @@
 
 Estamos desarrollando un robot minisumo que podamos controlar desde un celular por Bluetooth. Nuestro diseño usa un PIC18F4550 para recibir los comandos y un puente H L298 para manejar los dos motores.
 
-## Avance 1 · Conexiones y prueba serial
+Conexiones y prueba serial
 
 En esta primera etapa definimos los pines del PIC a partir del esquemático y preparamos una prueba con el LED azul. La idea es comprobar que el PIC recibe un comando antes de usarlo para mover el robot.
 
