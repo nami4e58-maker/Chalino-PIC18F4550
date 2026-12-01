@@ -1,0 +1,7 @@
+# Archivos generados por CCS C
+firmware/*.hex
+firmware/*.err
+firmware/*.lst
+firmware/*.sym
+firmware/*.cod
+firmware/*.ccspjt
