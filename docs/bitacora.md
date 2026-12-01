@@ -1,0 +1,11 @@
+# Bitácora de pruebas del minisumo
+
+Hicimos ocho pruebas controladas con copias del [programa UART](../firmware/prueba_uart.c). En cada ciclo introdujimos una condición incorrecta, revisamos qué mostró CCS y compilamos de nuevo después de corregirla. Los ajustes de pines y comandos se comprobaron con el listado que genera el compilador y con el [mapa de conexiones](../hardware/conexiones.md).
+
+La [simulación en Proteus](prueba-uart.md) y la conexión física siguen pendientes.
+
+## 1. CCS no encuentra la cabecera del PIC
+
+Compilamos desde una carpeta donde CCS no encontraba `18F4550.h`. El compilador mostró `Error 18` y `File can not be opened`. No se generó el archivo `.hex`.
+
+Hicimos accesible la cabecera desde la carpeta `Devices` de CCS. Con la cabecera disponible, la misma fuente compiló con **0 errores y 0 advertencias** y generó el `.hex`.

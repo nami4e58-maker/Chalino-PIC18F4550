@@ -9,6 +9,7 @@ En esta primera etapa definimos los pines del PIC a partir del esquemático y pr
 - [Esquemático y mapa de conexiones](hardware/conexiones.md) del PIC, el L298, los servos y la terminal virtual. Aquí está también la conexión propuesta para el módulo HC-05.
 - [Programa de prueba UART](firmware/prueba_uart.c). Con `1` enciende el LED azul y con `0` lo apaga. El PIC responde por el puerto serial y mantiene deshabilitados los motores durante la prueba.
 - [Pasos para la prueba en Proteus](docs/prueba-uart.md) y tabla de respuestas esperadas.
+- [Bitácora de pruebas y correcciones](docs/bitacora.md) con los ocho ciclos de revisión del programa.
 
 El programa ya compiló en CCS C (PCH) con cero errores y cero advertencias. El siguiente paso es cargarlo en Proteus y comprobar las respuestas de la terminal y del LED.
 
