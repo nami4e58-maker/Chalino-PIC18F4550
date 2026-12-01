@@ -21,3 +21,9 @@ Volvimos a `UART1`, que usa `RC6/TX` y `RC7/RX`. La compilación generó el `.he
 Pusimos `19200` baudios en una copia del programa. CCS compiló, pero su listado confirmó ese valor y la terminal de nuestra guía está a `9600`. Con esas dos configuraciones los extremos no podrían interpretar los datos correctamente.
 
 Dejamos el programa a `9600` baudios. El nuevo listado de CCS muestra `baud=9600` y el `.hex` se generó sin errores.
+
+## 4. El LED quedó asignado a RD0
+
+Al asignar `PIN_D0` al LED azul, CCS compiló. En el listado vimos que la orden de encendido ponía en alto el bit 0 del puerto D. En el esquemático, esa salida va a `ENB` del L298.
+
+Restauramos `PIN_D1` para el LED. El listado de la nueva compilación muestra que la orden sube el bit 1 del puerto D, que corresponde al LED azul.
