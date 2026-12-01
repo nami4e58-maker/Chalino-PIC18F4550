@@ -19,3 +19,5 @@ El programa ya compiló en CCS C (PCH) con cero errores y cero advertencias. El 
 2. Conectar el HC-05 al PIC y repetir los comandos desde un teléfono.
 3. Probar los motores por separado e incorporar los comandos de movimiento.
 4. Evaluar los servos laterales propuestos y definir cómo se integrarán al chasis. [Adaptación vehicular, issue #1](https://github.com/nami4e58-maker/Chalino-PIC18F4550/issues/1)
+
+El proyecto requiere tres librerías. Las implementaremos cuando esté lista la PCB.
