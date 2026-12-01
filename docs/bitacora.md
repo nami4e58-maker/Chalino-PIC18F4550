@@ -39,3 +39,9 @@ Cambiamos la inicialización a `output_low(ENA_L298)`. El nuevo listado muestra 
 Dejamos `output_low` en la rama del carácter `1`. En el listado, esa rama bajaba `RD1` aunque conservaba la respuesta `LED ON`.
 
 Usamos `output_high` para `1`. En el listado corregido, esa rama sube `RD1` y luego envía `LED ON`.
+
+## 7. Confundimos la letra O con el número 0
+
+Escribimos la letra `O` como comando de apagado. La comparación que generó CCS aceptaba `0x4F`, el código de esa letra. La guía pide enviar el número `0`.
+
+Volvimos a `case '0'`. En la nueva compilación verificamos que la comparación acepta `0x30`, el código del número `0`.
