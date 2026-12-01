@@ -33,3 +33,9 @@ Restauramos `PIN_D1` para el LED. El listado de la nueva compilación muestra qu
 Inicializamos `ENA` con `output_high`. CCS compiló y el listado mostró que el programa ponía en alto `RC0` desde el arranque. Eso habilitaría un canal del L298 durante la prueba del LED.
 
 Cambiamos la inicialización a `output_low(ENA_L298)`. El nuevo listado muestra que `RC0` se inicializa en bajo. Esta revisión se hizo sin conectar motores.
+
+## 6. El programa decía LED ON, pero mandaba apagarlo
+
+Dejamos `output_low` en la rama del carácter `1`. En el listado, esa rama bajaba `RD1` aunque conservaba la respuesta `LED ON`.
+
+Usamos `output_high` para `1`. En el listado corregido, esa rama sube `RD1` y luego envía `LED ON`.
