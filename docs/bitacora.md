@@ -15,3 +15,9 @@ Hicimos accesible la cabecera desde la carpeta `Devices` de CCS. Con la cabecera
 Elegimos `UART2` por equivocación en `#use rs232`. CCS mostró `Error 100` con el mensaje `No Second UART`. Los demás errores venían de que el puerto `TERMINAL` no pudo declararse.
 
 Volvimos a `UART1`, que usa `RC6/TX` y `RC7/RX`. La compilación generó el `.hex` con **0 errores y 0 advertencias**.
+
+## 3. La velocidad del PIC no coincide con la terminal
+
+Pusimos `19200` baudios en una copia del programa. CCS compiló, pero su listado confirmó ese valor y la terminal de nuestra guía está a `9600`. Con esas dos configuraciones los extremos no podrían interpretar los datos correctamente.
+
+Dejamos el programa a `9600` baudios. El nuevo listado de CCS muestra `baud=9600` y el `.hex` se generó sin errores.
