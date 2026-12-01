@@ -27,3 +27,9 @@ Dejamos el programa a `9600` baudios. El nuevo listado de CCS muestra `baud=9600
 Al asignar `PIN_D0` al LED azul, CCS compiló. En el listado vimos que la orden de encendido ponía en alto el bit 0 del puerto D. En el esquemático, esa salida va a `ENB` del L298.
 
 Restauramos `PIN_D1` para el LED. El listado de la nueva compilación muestra que la orden sube el bit 1 del puerto D, que corresponde al LED azul.
+
+## 5. Un canal del puente quedó habilitado al iniciar
+
+Inicializamos `ENA` con `output_high`. CCS compiló y el listado mostró que el programa ponía en alto `RC0` desde el arranque. Eso habilitaría un canal del L298 durante la prueba del LED.
+
+Cambiamos la inicialización a `output_low(ENA_L298)`. El nuevo listado muestra que `RC0` se inicializa en bajo. Esta revisión se hizo sin conectar motores.
